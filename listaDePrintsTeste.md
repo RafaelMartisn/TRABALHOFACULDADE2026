@@ -1,0 +1,12 @@
+<img width="732" height="752" alt="PostComMEUnome" src="https://github.com/user-attachments/assets/4a1b3839-4362-4130-9b42-6d1b516bf742" />
+<img width="1701" height="1042" alt="pedidosClientePOts" src="https://github.com/user-attachments/assets/5d7612ae-c047-424e-b881-43de47276cff" />
+<img width="1461" height="927" alt="MostraPOstmanFuncion" src="https://github.com/user-attachments/assets/828c0e8a-fe1f-4984-901e-19104e245bca" />
+<img width="1147" height="1027" alt="GETpedidos" src="https://github.com/user-attachments/assets/ce7c2277-75cf-4016-933e-18a97c12aa09" />
+<img width="1270" height="770" alt="AcheiMeuNOmeComGet" src="https://github.com/user-attachments/assets/f58b3ed5-0199-426c-aa70-e0ddcb01f48d" />
+<img width="1257" height="767" alt="VisualizarListaComGET" src="https://github.com/user-attachments/assets/aa67106d-7a93-4e7b-9f34-8e2eea02a635" />
+<img width="1095" height="727" alt="VerificaçãoPOsDELETE" src="https://github.com/user-attachments/assets/c63b7a60-d1aa-4a02-b622-ccf0659c1f3b" />
+<img width="1248" height="803" alt="testesGETpoSTMAN" src="https://github.com/user-attachments/assets/6c461a75-e7c9-4c60-9777-d12f3b826f49" />
+<img width="1036" height="1023" alt="TesteDePRODUTOpost" src="https://github.com/user-attachments/assets/c3fef53e-aa85-4eea-ba91-5b81a3f2ca74" />
+<img width="1271" height="791" alt="TesteDelete" src="https://github.com/user-attachments/assets/8ca54b05-85cd-4cbc-8d23-4b06d8139da0" />
+<img width="1086" height="867" alt="TesteCliente+NU" src="https://github.com/user-attachments/assets/87939149-4d42-4756-a4ae-6c8156f7f711" />
+<img width="1282" height="783" alt="TESTEaddUSuarioPOST" src="https://github.com/user-attachments/assets/1db483d7-624d-4aa4-b423-63b06bb55744" />
